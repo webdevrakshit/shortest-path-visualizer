@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shortest Path Visualizer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Shortest Path Visualizer</h1>
+  </header>
+
+  <div id="controls">
+    <label for="algorithm">Choose Algorithm:</label>
+    <select id="algorithm">
+      <option value="bfs">BFS (Breadth First Search)</option>
+      <option value="dijkstra">Dijkstra</option>
+      <option value="astar">A*</option>
+      <option value="dfs">DFS</option>
+      <option value="bellman">Bellman-Ford</option>
+    </select>
+
+    <button id="startBtn">Start</button>
+    <button id="clearBtn">Reset</button>
+
+    <label>Speed:</label>
+    <input type="range" id="speed" min="10" max="500" value="100">
+    <span id="stats"></span>
+  </div>
+
+  <div id="grid"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
